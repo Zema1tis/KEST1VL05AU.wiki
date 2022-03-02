@@ -1,4 +1,4 @@
-## Domain names and host configurations
+## Domain name and host configurations
 
 ![](https://github.com/Zema1tis/KEST1VL05AU/blob/main/FQDM.png)
 
@@ -24,6 +24,6 @@
 
 ![](https://github.com/Zema1tis/KEST1VL05AU/blob/main/usersCSV.png)
 
-Users made!
+## Users made!
 
 ![](https://github.com/Zema1tis/KEST1VL05AU/blob/main/users%20made.png)
